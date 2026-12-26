@@ -1,20 +1,17 @@
 <div align="center">
-  <picture>
-    <img src="https://github.com/user-attachments/assets/5aed5adb-573d-4e3a-9f11-83cf13bcc30d">
-  </picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=230&section=header&text=Ishan%20Madhusha&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20AI%20Developer&descAlignY=58&animation=fadeIn" width="100%" alt="Ishan Madhusha, Full-Stack, Mobile and AI Developer"/>
+ 
+<a href="https://ishan-madhusha-dev.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineering+Undergraduate+%F0%9F%8E%93;Building+mobile+%26+desktop+apps+%F0%9F%93%B1;Java+%7C+Spring+Boot+%7C+Flutter+%7C+React;Exploring+Machine+Learning+%F0%9F%A4%96" alt="Typing introduction"/>
+</a>
+ 
+<br/>
+ 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-38bdf8?style=for-the-badge&logo=vercel&logoColor=white)](https://ishan-madhusha-dev.vercel.app)
+[![Email](https://img.shields.io/badge/Email-Say%20Hi-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paishanmadusha@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=PAIshanMadusha&label=Profile%20views&color=1d4ed8&style=for-the-badge)
+ 
 </div>
-
-<div align="center">
-  <picture>
-    <img src="https://github.com/user-attachments/assets/6e08d96c-d3aa-4e44-b6b8-a24c2925af33" width="210px">
-  </picture>
-</div>
-
-<h1 align="center">HI 👋, I'M ISHAN MADHUSHA</h1>
-<h3 align="center">📝I'm an Undergraduate Student Passionate About Mobile and Desktop Application Development📝</h3>
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=PAIshanMadusha&label=Profile%20views&color=0e75b6&style=flat" alt="PAIshanMadusha" /> </p>
-
 <h2><picture><img src = "https://github.com/user-attachments/assets/bba6086c-5177-4cee-9b05-83ce59f196f2" width = 50px></picture> ABOUT ME:</h2>
 <table width="100%" align="center">
   <tr>
@@ -70,23 +67,15 @@
   <img src="https://github.com/user-attachments/assets/542c02da-dc95-44ca-a4f4-bd730b97f066" width="30px"> CONNECT WITH ME:
 </h2>
 
-<p align="center">
-  <a href="https://linkedin.com/in/ishan-madusha-b457921ba">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="40"/>
-  </a>
-  <a href="https://fb.com/ishan.madusha.313">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="40"/>
-  </a>
-  <a href="https://instagram.com/ishan_madusha_">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="40"/>
-  </a>
-  <a href="https://medium.com/@ishanmadusha">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" height="40"/>
-  </a>
-  <a href="https://discord.gg/957079163980906560">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" height="40"/>
-  </a>
-</p>
+<div align="center">
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/ishan-madusha-b457921ba)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ishanmadusha)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/ishan.madusha.313)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ishan_madusha_)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/957079163980906560)
+
+</div>
 
 <h2>
   <img src="https://github.com/user-attachments/assets/d51ab2c7-1d61-438d-a8e0-c2c65684d907" width="30px"> LANGUAGES AND TOOLS:
@@ -111,3 +100,5 @@
 
 <h2><picture><img src = "https://github.com/user-attachments/assets/c29e955b-09c1-4f26-98a6-f0343c6bc882" width = 50px></picture> SUPPORT:</h2>
 <p align="center"> <a href="https://www.buymeacoffee.com/ishanmadusha"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="ishanmadusha" /></a></p><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=120&section=footer" width="100%" alt=""/>
