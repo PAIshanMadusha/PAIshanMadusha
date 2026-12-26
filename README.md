@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=230&section=header&text=Ishan%20Madhusha&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20AI%20Developer&descAlignY=58&animation=fadeIn" width="100%" alt="Ishan Madhusha, Full-Stack, Mobile and AI Developer"/>
  
 <a href="https://ishan-madhusha-dev.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineering+Undergraduate+%F0%9F%8E%93;Building+mobile+%26+desktop+apps+%F0%9F%93%B1;Java+%7C+Spring+Boot+%7C+Flutter+%7C+React;Exploring+Machine+Learning+%F0%9F%A4%96" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=BSc(Hons)+Software+Engineering+Graduate+%F0%9F%8E%93;Building+Web,+Desktop+%26+Mobile+Applications+%F0%9F%92%BB;Next.js+%7C+WordPress+%7C+Flutter+%7C+Spring+Boot;Exploring+DevOps,+AI,+ML+%26+DL+%F0%9F%A4%96" alt="Typing Introduction"/>
 </a>
  
 <br/>
